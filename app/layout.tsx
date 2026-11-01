@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { metaDescription } from "@/lib/seo";
 import "./globals.css";
 
@@ -21,19 +22,25 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1340216680351633"
           crossOrigin="anonymous"
         />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-CT2040FK0K" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
+      </head>
+      <body className="font-sans antialiased">
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            if (window.location.hostname === 'laundrymatnearme.com' || window.location.hostname === 'www.laundrymatnearme.com') {
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
               gtag('config', 'G-CT2040FK0K');
-            `,
-          }}
-        />
-      </head>
-      <body className="font-sans antialiased">{children}</body>
+
+              var googleAnalyticsScript = document.createElement('script');
+              googleAnalyticsScript.async = true;
+              googleAnalyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-CT2040FK0K';
+              document.head.appendChild(googleAnalyticsScript);
+            }
+          `}
+        </Script>
+        {children}
+      </body>
     </html>
   );
 }
