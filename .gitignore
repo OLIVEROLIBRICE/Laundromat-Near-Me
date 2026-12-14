@@ -9,3 +9,6 @@ prisma/dev.db-journal
 
 # Local Netlify folder
 .netlify
+
+.open-next/
+.wrangler/
