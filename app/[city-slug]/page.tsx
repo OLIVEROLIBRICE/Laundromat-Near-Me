@@ -6,6 +6,7 @@ import { ExternalLink, Landmark, Mail, Search } from "lucide-react";
 import { Breadcrumbs, PageShell } from "@/components/site-shell";
 import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
+import { CityFaq } from "@/components/city-faq";
 import { getPopularCity, popularCities } from "@/lib/popular-cities";
 import { cityResources } from "@/lib/city-resources";
 import { getDirectoryCity } from "@/lib/directory-listings";
@@ -26,7 +27,9 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!city) return {};
   const count = getCityListings(city.slug).length;
   const title = `${count ? `${count} ` : ""}Laundromats in ${city.name}, ${city.abbr} | Laundromat Near Me`;
-  const description = count ? `Browse ${count} ${city.name} laundromats with supplied addresses, phones, ratings, reviews, services, pricing, and websites. Confirm details directly before visiting.` : metaDescription(city.intro);
+  const listings = getCityListings(city.slug);
+  const open24 = listings.filter((listing) => listing.is24Hours).length;
+  const description = count ? metaDescription(`Find ${count} laundromats in ${city.name}, ${city.abbr}${open24 ? `, including ${open24} open 24 hours` : ""}. Compare ratings, reviews, hours, wash-and-fold service, and locations across ${city.name}.`) : metaDescription(city.intro);
   const image = absoluteUrl(`/cities/${city.image}`);
   return {
     title,
@@ -103,7 +106,7 @@ export default function PopularCityPage({ params }: Props) {
       <div className="mb-8 max-w-3xl">
         <p className="text-sm font-bold uppercase tracking-[.18em] text-brand-600">{editorial.name} directory</p>
         <h2 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{listings.length} laundromats in {editorial.name}</h2>
-        <p className="mt-4 leading-7 text-slate-600">These records were supplied for this directory and have not been independently verified. Confirm current hours, pricing, services, and availability directly with the business before visiting.</p>
+        <p className="mt-4 leading-7 text-slate-600">Compare {listings.length} {editorial.name} laundromats by rating, hours, and services{listings.some((listing) => listing.is24Hours) ? `, including ${listings.filter((listing) => listing.is24Hours).length} open 24 hours` : ""}.</p>
       </div>
       <CityListings listings={listings} cityName={editorial.name} citySlug={editorial.slug}/>
     </section> : <section className="mx-auto max-w-4xl px-5 py-16 text-center lg:px-8">
@@ -114,6 +117,8 @@ export default function PopularCityPage({ params }: Props) {
         <Link href="/contact" className="focus-ring mt-6 inline-flex rounded-xl bg-brand-600 px-6 py-3 font-bold text-white hover:bg-brand-700">Suggest a laundromat</Link>
       </div>
     </section>}
+
+    {hasListings && <CityFaq cityName={editorial.name} citySlug={editorial.slug} stateAbbr={editorial.abbr} listings={listings}/>}
 
     <section className="border-t border-slate-200 bg-white">
       <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">

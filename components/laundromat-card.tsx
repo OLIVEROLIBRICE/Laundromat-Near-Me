@@ -45,7 +45,23 @@ export function LaundromatCard({ listing, cityName, citySlug, listingHref }: Pro
     : "";
   const displayAddress = locality ? `${listing.address}, ${locality}` : listing.address;
   const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${listing.name}, ${displayAddress}`)}`;
-  const pricingItems = typeof listing.pricing === "string"
+  // Placeholder pricing was seeded identically across listings; hide it until
+  // real per-listing prices are imported. Only the known placeholder pattern
+  // is suppressed, so genuine prices will show once data is corrected.
+  const isPlaceholderPricing = (() => {
+    const values = typeof listing.pricing === "string"
+      ? listing.pricing
+      : [listing.pricing.washPrice, listing.pricing.dryPrice, listing.pricing.washFoldPrice].filter(Boolean).join("; ");
+    const normalized = values.replace(/\s+/g, " ").toLowerCase();
+    return normalized.includes("$3.50") && normalized.includes("$2.50") && normalized.includes("$1.25");
+  })();
+  const cleanDescription = listing.description
+    ?.replace(/\bserving the serving\b/gi, "serving")
+    .replace(/\bserving serving\b/gi, "serving")
+    .replace(/\bin serving\b/gi, "serving")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+  const pricingItems = isPlaceholderPricing ? [] : typeof listing.pricing === "string"
     ? listing.pricing.split(";").map((item) => item.trim()).filter(Boolean)
     : [
       listing.pricing.washPrice ? `Wash ${listing.pricing.washPrice}` : "",
@@ -86,14 +102,14 @@ export function LaundromatCard({ listing, cityName, citySlug, listingHref }: Pro
         {listing.services.map((service) => <span key={service} className="rounded-lg bg-brand-50 px-3 py-1.5 text-xs font-extrabold text-brand-700">{service}</span>)}
         {listing.hasParking && <span className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-50 px-3 py-1.5 text-xs font-extrabold text-emerald-700"><Car size={14}/>Parking</span>}
         {(listing.hasWifi || listing.hasWiFi) && <span className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-50 px-3 py-1.5 text-xs font-extrabold text-emerald-700"><Wifi size={14}/>Wi-Fi</span>}
-        {(listing.acceptsCards || listing.paymentMethods.some((method) => /card/i.test(method))) && <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-extrabold text-slate-600"><CreditCard size={14}/>Card payment</span>}
+        {listing.acceptsCards === true && <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-extrabold text-slate-600"><CreditCard size={14}/>Card payment</span>}
         {listing.paymentMethods.filter((method) => !/card/i.test(method)).map((method) => <span key={method} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-600">{method}</span>)}
       </div>
 
-      {listing.description && <p className="mt-5 text-sm leading-6 text-slate-600">{listing.description}</p>}
+      {cleanDescription && <p className="mt-5 text-sm leading-6 text-slate-600">{cleanDescription}</p>}
 
       {pricingItems.length > 0 && <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-        <p className="text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Supplied pricing</p>
+        <p className="text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Pricing</p>
         <div className="mt-3 flex flex-wrap gap-2">
           {pricingItems.map((item) => <span key={item} className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-extrabold text-slate-700 shadow-sm">{item}</span>)}
         </div>
