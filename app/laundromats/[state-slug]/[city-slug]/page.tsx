@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, PageShell } from "@/components/site-shell";
 import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
+import { CityGuideLinks } from "@/components/city-guide-links";
 import { cities, cityIntro, getCity, getState } from "@/lib/data";
 import { getDirectoryCity, isIndexableCityGuide } from "@/lib/directory-listings";
 import { getPopularCity } from "@/lib/popular-cities";
@@ -101,5 +102,6 @@ export default function CityPage({ params }: Props) {
         <Link href="/contact" className="focus-ring mt-6 inline-flex rounded-xl bg-brand-600 px-6 py-3 font-bold text-white hover:bg-brand-700">Suggest a laundromat</Link>
       </div>
     </section>}
+    <CityGuideLinks citySlug={city.slug} cityName={city.name}/>
   </PageShell>;
 }

@@ -35,6 +35,14 @@ const featuredStates = Array.from(new Set(cityGuides.map((city) => city.state)))
   state,
   cities: cityGuides.filter((city) => city.state === state).sort((a, b) => a.name.localeCompare(b.name)),
 }));
+const mostSearchedCities = [
+  { name: "Chicago", state: "IL", href: "/laundromats/illinois/chicago" },
+  { name: "Detroit", state: "MI", href: "/laundromats/michigan/detroit" },
+  { name: "San Antonio", state: "TX", href: "/laundromats/texas/san-antonio" },
+  { name: "San Diego", state: "CA", href: "/laundromats/california/san-diego" },
+  { name: "Dallas", state: "TX", href: "/laundromats/texas/dallas" },
+  { name: "Seattle", state: "WA", href: "/laundromats/washington/seattle" },
+];
 const directoryStateCount = new Set(directoryCities.map((city) => city.state)).size;
 
 const serviceGuides = [
@@ -176,6 +184,14 @@ export default function Home() {
                   <span className="mt-0.5 block text-[10px] font-bold uppercase tracking-[.14em] text-white/80">{city.state}</span>
                 </span>
               </Link>)}
+            </div>
+            <div className="mt-8">
+              <p className="text-xs font-extrabold uppercase tracking-[.2em] text-[#93c5fd]">Most searched cities</p>
+              <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+                {mostSearchedCities.map((city) => <Link key={city.href} href={city.href} className="focus-ring rounded-xl border border-[#93c5fd]/75 bg-[#3b82f6] px-3 py-4 text-center shadow-lg transition hover:-translate-y-1 hover:bg-[#2563eb] hover:shadow-2xl">
+                  <strong className="block text-sm font-extrabold sm:text-base">Laundromats in {city.name}, {city.state}</strong>
+                </Link>)}
+              </div>
             </div>
           </div>
         </div>

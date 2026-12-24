@@ -6,6 +6,7 @@ import { ExternalLink, Landmark, Mail, Search } from "lucide-react";
 import { Breadcrumbs, PageShell } from "@/components/site-shell";
 import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
+import { CityGuideLinks } from "@/components/city-guide-links";
 import { getPopularCity, popularCities } from "@/lib/popular-cities";
 import { cityResources } from "@/lib/city-resources";
 import { getDirectoryCity, isIndexableCityGuide } from "@/lib/directory-listings";
@@ -115,6 +116,8 @@ export default function PopularCityPage({ params }: Props) {
         <Link href="/contact" className="focus-ring mt-6 inline-flex rounded-xl bg-brand-600 px-6 py-3 font-bold text-white hover:bg-brand-700">Suggest a laundromat</Link>
       </div>
     </section>}
+
+    <CityGuideLinks citySlug={editorial.slug} cityName={editorial.name}/>
 
     <section className="border-t border-slate-200 bg-white">
       <div className="mx-auto max-w-7xl px-5 py-16 lg:px-8">
