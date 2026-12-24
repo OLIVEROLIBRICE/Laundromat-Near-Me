@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { Breadcrumbs, PageShell } from "@/components/site-shell";
 import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
+import { CityFaq } from "@/components/city-faq";
 import { cities, cityIntro, getCity, getState } from "@/lib/data";
 import { getDirectoryCity } from "@/lib/directory-listings";
 import { getPopularCity } from "@/lib/popular-cities";
@@ -26,7 +27,9 @@ export function generateMetadata({ params }: Props): Metadata {
   const stateLabel = getState(city.stateSlug)?.abbr ?? city.state;
   const count = getCityListings(city.stateSlug, city.slug).length;
   const title = `${count ? `${count} ` : ""}Laundromats in ${city.name}, ${stateLabel} | Laundromat Near Me`;
-  const description = count ? `Browse ${count} ${city.name} laundromats with supplied addresses, phones, ratings, reviews, services, pricing, and websites. Confirm details directly before visiting.` : metaDescription(cityIntro(city));
+  const listings = getCityListings(city.stateSlug, city.slug);
+  const open24 = listings.filter((listing) => listing.is24Hours).length;
+  const description = count ? metaDescription(`Find ${count} laundromats in ${city.name}, ${stateLabel}${open24 ? `, including ${open24} open 24 hours` : ""}. Compare ratings, reviews, hours, wash-and-fold service, and locations near ${city.neighborhoods.slice(0, 3).join(", ")}.`) : metaDescription(cityIntro(city));
   const path = `/laundromats/${city.stateSlug}/${city.slug}`;
   return { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path }, twitter: { title, description } };
 }
@@ -85,14 +88,15 @@ export default function CityPage({ params }: Props) {
       </div>
     </section>
     <CityServiceLinks citySlug={city.slug} cityName={city.name}/>
-    {hasListings ? <section id="listings" className="mx-auto max-w-7xl scroll-mt-8 px-5 py-16 lg:px-8">
+    {hasListings ? <><section id="listings" className="mx-auto max-w-7xl scroll-mt-8 px-5 py-16 lg:px-8">
       <div className="mb-8 max-w-3xl">
         <p className="text-sm font-bold uppercase tracking-[.18em] text-brand-600">{city.name} directory</p>
         <h2 className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">{listings.length} laundromats in {city.name}</h2>
-        <p className="mt-4 leading-7 text-slate-600">These records were supplied for this directory and have not been independently verified. Confirm current hours, pricing, services, and availability directly with the business before visiting.</p>
+        <p className="mt-4 leading-7 text-slate-600">Compare {listings.length} {city.name} laundromats by rating, hours, and services{listings.some((listing) => listing.is24Hours) ? `, including ${listings.filter((listing) => listing.is24Hours).length} open 24 hours` : ""}. Neighborhoods covered include {city.neighborhoods.slice(0, 3).join(", ")}.</p>
       </div>
       <CityListings listings={listings} cityName={city.name} citySlug={city.slug}/>
-    </section> : <section className="mx-auto max-w-4xl px-5 py-16 text-center">
+    </section>
+    <CityFaq cityName={city.name} citySlug={city.slug} stateAbbr={stateLabel} listings={listings} neighborhoods={city.neighborhoods}/></> : <section className="mx-auto max-w-4xl px-5 py-16 text-center">
       <div className="rounded-3xl border border-brand-100 bg-white p-8 shadow-soft sm:p-12">
         <p className="text-sm font-bold uppercase tracking-[.18em] text-brand-600">Directory update</p>
         <h2 className="mt-3 font-display text-3xl font-extrabold">Verified listings are coming soon</h2>
