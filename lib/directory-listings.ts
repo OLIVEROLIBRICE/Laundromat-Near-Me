@@ -88,6 +88,16 @@ export function getDirectoryCity(slug: string) {
   return directoryCities.find((city) => city.slug === slug);
 }
 
+// Quality gate for an indexable city guide: at least 3 supplied listings,
+// matching MIN_CITY_SERVICE_LISTINGS. Below-gate guides stay reachable for
+// visitors but are noindexed and kept out of the sitemap until enriched.
+export const MIN_CITY_GUIDE_LISTINGS = 3;
+
+export function isIndexableCityGuide(slug: string) {
+  const city = getDirectoryCity(slug);
+  return Boolean(city && city.listings.length >= MIN_CITY_GUIDE_LISTINGS);
+}
+
 export const directoryListings: DirectoryListing[] = directoryCities.flatMap((city) => city.listings.map((listing) => ({
   ...listing,
   cityName: city.name,

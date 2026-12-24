@@ -8,7 +8,7 @@ import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
 import { getPopularCity, popularCities } from "@/lib/popular-cities";
 import { cityResources } from "@/lib/city-resources";
-import { getDirectoryCity } from "@/lib/directory-listings";
+import { getDirectoryCity, isIndexableCityGuide } from "@/lib/directory-listings";
 import { absoluteUrl, metaDescription } from "@/lib/seo";
 
 type Props = { params: { "city-slug": string } };
@@ -32,6 +32,7 @@ export function generateMetadata({ params }: Props): Metadata {
     title,
     description,
     alternates: { canonical: `/${city.slug}` },
+    robots: { index: isIndexableCityGuide(city.slug), follow: true },
     openGraph: { title, description, type: "website", url: `/${city.slug}`, images: [{ url: image, alt: city.alt }] },
     twitter: { card: "summary_large_image", title, description, images: [image] },
   };

@@ -5,7 +5,7 @@ import { Breadcrumbs, PageShell } from "@/components/site-shell";
 import { CityListings, type CityListing } from "@/components/brooklyn-listings";
 import { CityServiceLinks } from "@/components/city-service-links";
 import { cities, cityIntro, getCity, getState } from "@/lib/data";
-import { getDirectoryCity } from "@/lib/directory-listings";
+import { getDirectoryCity, isIndexableCityGuide } from "@/lib/directory-listings";
 import { getPopularCity } from "@/lib/popular-cities";
 import { absoluteUrl, metaDescription } from "@/lib/seo";
 
@@ -28,7 +28,8 @@ export function generateMetadata({ params }: Props): Metadata {
   const title = `${count ? `${count} ` : ""}Laundromats in ${city.name}, ${stateLabel} | Laundromat Near Me`;
   const description = count ? `Browse ${count} ${city.name} laundromats with supplied addresses, phones, ratings, reviews, services, pricing, and websites. Confirm details directly before visiting.` : metaDescription(cityIntro(city));
   const path = `/laundromats/${city.stateSlug}/${city.slug}`;
-  return { title, description, alternates: { canonical: path }, openGraph: { title, description, url: path }, twitter: { title, description } };
+  const indexable = isIndexableCityGuide(city.slug);
+  return { title, description, alternates: { canonical: path }, robots: { index: indexable, follow: true }, openGraph: { title, description, url: path }, twitter: { title, description } };
 }
 
 export default function CityPage({ params }: Props) {
