@@ -16,7 +16,6 @@ function getCityListings(stateSlug: string, citySlug: string): CityListing[] {
   return directoryCity?.canonicalPath === `/laundromats/${stateSlug}/${citySlug}` ? directoryCity.listings : [];
 }
 
-export const dynamicParams = false;
 export function generateStaticParams() {
   return cities.map((city) => ({ "state-slug": city.stateSlug, "city-slug": city.slug }));
 }

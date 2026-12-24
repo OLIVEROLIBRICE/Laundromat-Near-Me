@@ -5,7 +5,6 @@ import { getEligibleCityService, getEligibleCityServices } from "@/lib/city-serv
 
 type Props = { params: { "city-slug": string; "service-slug": string } };
 
-export const dynamicParams = false;
 
 export function generateStaticParams() {
   return getEligibleCityServices()
