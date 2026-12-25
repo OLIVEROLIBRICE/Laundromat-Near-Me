@@ -20,8 +20,27 @@ const cityServiceSlugs = new Set([
   "mobile-payment-laundromats",
 ]);
 
+// Pre-migration guide URLs still earning impressions in Search Console
+// (769 impressions, Nov 26 to Dec 23, 2026) but returning 404 since the
+// Dec 13-14, 2026 migration renamed the slugs. Redirect each to the live
+// guide on the same topic.
+const legacyGuideRedirects = new Map([
+  ["/blog/are-laundromats-open-24-hours", "/blog/laundromats-near-me-open-24-hours"],
+  ["/blog/what-to-bring-to-laundromat", "/blog/what-to-bring-to-a-laundromat"],
+  ["/blog/laundromat-vs-wash-and-fold-cost", "/blog/laundromat-vs-laundry-service-cost"],
+  ["/blog/self-service-vs-full-service-laundry", "/blog/self-service-vs-full-service-laundromat"],
+  ["/blog/how-much-does-laundry-cost", "/blog/how-much-does-a-laundromat-cost"],
+]);
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  const legacyGuideTarget = legacyGuideRedirects.get(pathname.replace(/\/$/, ""));
+  if (legacyGuideTarget) {
+    const url = request.nextUrl.clone();
+    url.pathname = legacyGuideTarget;
+    return NextResponse.redirect(url, 308);
+  }
 
   const lastPathSegment = pathname.split("/").filter(Boolean).at(-1);
   const isCityServiceWithoutSlash = Boolean(lastPathSegment && cityServiceSlugs.has(lastPathSegment) && !pathname.endsWith("/"));
