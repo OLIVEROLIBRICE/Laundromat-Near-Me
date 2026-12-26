@@ -45,13 +45,25 @@ export function LaundromatCard({ listing, cityName, citySlug, listingHref }: Pro
     : "";
   const displayAddress = locality ? `${listing.address}, ${locality}` : listing.address;
   const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${listing.name}, ${displayAddress}`)}`;
-  const pricingItems = typeof listing.pricing === "string"
+  const suppliedPricingItems = typeof listing.pricing === "string"
     ? listing.pricing.split(";").map((item) => item.trim()).filter(Boolean)
     : [
       listing.pricing.washPrice ? `Wash ${listing.pricing.washPrice}` : "",
       listing.pricing.dryPrice ? `Dry ${listing.pricing.dryPrice}` : "",
       listing.pricing.washFoldPrice ? `Wash & Fold ${listing.pricing.washFoldPrice}` : "",
     ].filter(Boolean);
+  // 1,026 of 1,055 supplied records carry this identical placeholder price set
+  // (audited Dec 25, 2026). It is not a checked price for any one business, so
+  // it is not shown. Pricing that differs from the placeholder still shows,
+  // labelled supplied and not verified, until checked at the business.
+  const placeholderPricing = ["wash $3.50", "dry $2.50"];
+  const isPlaceholderPricing = suppliedPricingItems.length === 3
+    && placeholderPricing.every((item) => suppliedPricingItems.some((value) => value.toLowerCase() === item))
+    && suppliedPricingItems.some((value) => /\$1\.25\/lb$/.test(value));
+  const pricingItems = isPlaceholderPricing ? [] : suppliedPricingItems;
+  const description = listing.description
+    ? listing.description.replace(/\bin in\b/g, "in").replace(/\bserving in /g, "serving ").replace(/\bin serving\b/g, "serving").replace(/\bserving serving\b/g, "serving")
+    : listing.description;
 
   return <article id={`${citySlug}-listing-${listing.id}`} className="group scroll-mt-6 overflow-hidden rounded-3xl border border-brand-100 bg-white shadow-[0_14px_38px_rgba(30,64,175,.10)] transition duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-[0_20px_48px_rgba(30,64,175,.18)]">
     <div className="relative overflow-hidden bg-gradient-to-br from-[#17243a] via-[#101c30] to-[#0a1322] p-5 text-white">
@@ -90,10 +102,10 @@ export function LaundromatCard({ listing, cityName, citySlug, listingHref }: Pro
         {listing.paymentMethods.filter((method) => !/card/i.test(method)).map((method) => <span key={method} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-600">{method}</span>)}
       </div>
 
-      {listing.description && <p className="mt-5 text-sm leading-6 text-slate-600">{listing.description}</p>}
+      {description && <p className="mt-5 text-sm leading-6 text-slate-600">{description}</p>}
 
       {pricingItems.length > 0 && <div className="mt-5 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-        <p className="text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Supplied pricing</p>
+        <p className="text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Supplied pricing, not verified</p>
         <div className="mt-3 flex flex-wrap gap-2">
           {pricingItems.map((item) => <span key={item} className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-extrabold text-slate-700 shadow-sm">{item}</span>)}
         </div>
