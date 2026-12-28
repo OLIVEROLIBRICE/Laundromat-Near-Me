@@ -83,7 +83,7 @@ export default function CityPage({ params }: Props) {
       <div className="mx-auto max-w-5xl px-5 py-16">
         <Breadcrumbs items={[{ label: city.name }]}/>
         <p className="text-sm font-bold uppercase tracking-[.18em] text-brand-600">Local laundry guide</p>
-        <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Laundromats in {city.name}, {stateLabel}</h1>
+        <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">{`Laundromats in ${city.name}, ${stateLabel}`}</h1>
         <p className="mt-6 text-lg leading-8 text-slate-600">{cityIntro(city)}</p>
       </div>
     </section>

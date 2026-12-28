@@ -88,7 +88,7 @@ export default function PopularCityPage({ params }: Props) {
         <div>
           <Breadcrumbs items={[{ label: editorial.name }]}/>
           <p className="text-sm font-bold uppercase tracking-[.18em] text-brand-600">Local laundry guide</p>
-          <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Laundromats in {editorial.name}, {editorial.abbr}</h1>
+          <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">{`Laundromats in ${editorial.name}, ${editorial.abbr}`}</h1>
           <p className="mt-6 text-lg leading-8 text-slate-600">{editorial.intro}</p>
           {hasListings ? <Link href="#listings" className="focus-ring mt-7 inline-flex items-center gap-2 rounded-full bg-brand-600 px-6 py-3 font-bold text-white transition hover:bg-brand-700"><Search size={18}/> Browse {listings.length} {editorial.name} listings</Link> : <Link href="/contact" className="focus-ring mt-7 inline-flex items-center gap-2 rounded-full bg-brand-600 px-6 py-3 font-bold text-white transition hover:bg-brand-700"><Mail size={18}/> Suggest a local laundromat</Link>}
         </div>
