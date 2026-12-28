@@ -26,8 +26,9 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!city) return {};
   const stateLabel = getState(city.stateSlug)?.abbr ?? city.state;
   const count = getCityListings(city.stateSlug, city.slug).length;
-  const title = `${count ? `${count} ` : ""}Laundromats in ${city.name}, ${stateLabel} | Laundromat Near Me`;
-  const description = count ? `Browse ${count} ${city.name} laundromats with supplied addresses, phones, ratings, reviews, services, pricing, and websites. Confirm details directly before visiting.` : metaDescription(cityIntro(city));
+  const isChicago = city.slug === "chicago";
+  const title = isChicago ? `${count} Chicago Laundromats Near You | 24-Hour and Wash & Fold` : `${count ? `${count} ` : ""}Laundromats in ${city.name}, ${stateLabel} | Laundromat Near Me`;
+  const description = isChicago ? `Compare ${count} Chicago laundromats in Pilsen, Logan Square, Humboldt Park, Englewood, and Rogers Park. Addresses, phones, and service options, with 24-hour and wash-and-fold pages. Confirm hours before you go.` : count ? `Browse ${count} ${city.name} laundromats with supplied addresses, phones, ratings, reviews, services, pricing, and websites. Confirm details directly before visiting.` : metaDescription(cityIntro(city));
   const path = `/laundromats/${city.stateSlug}/${city.slug}`;
   const indexable = isIndexableCityGuide(city.slug);
   return { title, description, alternates: { canonical: path }, robots: { index: indexable, follow: true }, openGraph: { title, description, url: path }, twitter: { title, description } };
