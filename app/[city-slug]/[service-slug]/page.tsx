@@ -15,7 +15,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props): Metadata {
   const entry = getEligibleCityService(params["city-slug"], params["service-slug"]);
   if (!entry || entry.city.canonicalPath !== `/${entry.city.slug}`) return {};
-  const title = `${entry.localPhrase} | Local Laundry Directory`;
+  const title = entry.localPhrase;
   const description = `${entry.localPhrase} includes ${entry.listings.length} qualifying locations with supplied ratings, addresses, services, payment options and business details.`;
   return {
     title,
