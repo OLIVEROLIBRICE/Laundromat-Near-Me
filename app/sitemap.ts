@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getEligibleCityServices().map((entry) => ({ url: `${SITE_URL}${entry.path}`, changeFrequency: "weekly" as const, priority: .75 })),
     ...popularCities.filter((city) => isIndexableCityGuide(city.slug)).map((city) => ({ url: `${SITE_URL}/${city.slug}`, changeFrequency: "weekly" as const, priority: .9 })),
     ...cities.filter((city) => !shortSlugs.has(city.slug) && isIndexableCityGuide(city.slug)).map((city) => ({ url: `${SITE_URL}/laundromats/${city.stateSlug}/${city.slug}`, changeFrequency: "weekly" as const, priority: .8 })),
+    { url: `${SITE_URL}/chicago-laundromat-index`, changeFrequency: "monthly", priority: .7 },
     { url: `${SITE_URL}/blog`, changeFrequency: "monthly", priority: .6 },
     ...articles.map((article) => ({ url: `${SITE_URL}/blog/${article.slug}`, changeFrequency: "monthly" as const, priority: .6 })),
     ...["about", "contact"].map((page) => ({ url: `${SITE_URL}/${page}`, changeFrequency: "yearly" as const, priority: .4 })),

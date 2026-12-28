@@ -41,6 +41,13 @@ export function CityGuideLinks({ citySlug, cityName }: { citySlug: string; cityN
           <Link href={guide.href} className="font-bold text-brand-700 underline decoration-brand-200 underline-offset-4">{guide.anchor}</Link>
           , then confirm hours with the business before you go.
         </p>
+        {citySlug === "chicago" ? (
+          <p className="mt-4 max-w-3xl leading-7 text-slate-600">
+            We also checked 25 Chicago storefronts on their own websites in Dec 2026. See the{" "}
+            <Link href="/chicago-laundromat-index" className="font-bold text-brand-700 underline decoration-brand-200 underline-offset-4">Chicago laundromat hours and services index</Link>
+            {" "}for stated hours, drop-off and pickup options, and published prices.
+          </p>
+        ) : null}
         {sibling ? (
           <p className="mt-4 leading-7 text-slate-600">
             Nearby option:{" "}
