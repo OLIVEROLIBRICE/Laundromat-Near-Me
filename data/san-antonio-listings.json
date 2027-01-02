@@ -343,7 +343,7 @@
     "state": "TX",
     "zipCode": "78223",
     "phone": "(210) 332-5056",
-    "website": "https://laundrychicks.com/",
+    "website": null,
     "hours": {
       "monday": "8:00 AM – 10:00 PM",
       "tuesday": "8:00 AM – 10:00 PM",
@@ -401,13 +401,13 @@
     "phone": "(210) 538-5054",
     "website": "https://stores.speedqueenlaundry.com/tx/san-antonio/3118-w-woodlawn-ave",
     "hours": {
-      "monday": "Open 24 hours",
-      "tuesday": "Open 24 hours",
-      "wednesday": "Open 24 hours",
-      "thursday": "Open 24 hours",
-      "friday": "Open 24 hours",
-      "saturday": "Open 24 hours",
-      "sunday": "Open 24 hours"
+      "monday": "7:00 AM – 1:00 AM",
+      "tuesday": "7:00 AM – 1:00 AM",
+      "wednesday": "7:00 AM – 1:00 AM",
+      "thursday": "7:00 AM – 1:00 AM",
+      "friday": "7:00 AM – 1:00 AM",
+      "saturday": "7:00 AM – 1:00 AM",
+      "sunday": "7:00 AM – 1:00 AM"
     },
     "rating": 4.4,
     "reviewCount": 508,
@@ -433,7 +433,7 @@
     "googlePlaceId": null,
     "latitude": 29.4241,
     "longitude": -98.4936,
-    "is24Hours": true,
+    "is24Hours": false,
     "hasWiFi": false,
     "hasParking": false,
     "acceptsCards": false,
@@ -695,8 +695,7 @@
       "Wash & Fold"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "amenities": [
       "Standard Amenities"
@@ -734,7 +733,7 @@
     "state": "TX",
     "zipCode": "78228",
     "phone": "(210) 233-8870",
-    "website": "https://www.sudslagoon.com/",
+    "website": null,
     "hours": {
       "monday": "7:00 AM – 10:00 PM",
       "tuesday": "7:00 AM – 10:00 PM",
@@ -785,20 +784,20 @@
     "id": "7a800905-b0c2-4c1a-9810-4c1d1dd23711",
     "slug": "laundry-r-us-san-antonio-tx",
     "name": "Laundry R Us",
-    "address": "3941 Eisenhauer Rd",
+    "address": "3941 Eisenhower Rd",
     "city": "San Antonio",
     "state": "TX",
     "zipCode": "78218",
-    "phone": "(210) 771-0615",
+    "phone": "(210) 276-0001",
     "website": "https://www.salaundryrus.com/",
     "hours": {
-      "monday": "7:00 AM – 12:00 AM",
-      "tuesday": "7:00 AM – 12:00 AM",
-      "wednesday": "7:00 AM – 12:00 AM",
-      "thursday": "7:00 AM – 12:00 AM",
-      "friday": "7:00 AM – 12:00 AM",
-      "saturday": "7:00 AM – 12:00 AM",
-      "sunday": "7:00 AM – 12:00 AM"
+      "monday": "7:00 AM – 11:00 PM",
+      "tuesday": "7:00 AM – 11:00 PM",
+      "wednesday": "7:00 AM – 11:00 PM",
+      "thursday": "7:00 AM – 11:00 PM",
+      "friday": "7:00 AM – 11:00 PM",
+      "saturday": "7:00 AM – 11:00 PM",
+      "sunday": "7:00 AM – 11:00 PM"
     },
     "rating": 4.7,
     "reviewCount": 86,
@@ -1530,12 +1529,10 @@
     "rating": 4.9,
     "reviewCount": 24,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Self-Service"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "amenities": [
       "Standard Amenities"
@@ -1687,13 +1684,13 @@
     "phone": "(210) 314-1086",
     "website": "https://stores.speedqueenlaundry.com/tx/san-antonio/3319-west-ave",
     "hours": {
-      "monday": "Open 24 hours",
-      "tuesday": "Open 24 hours",
-      "wednesday": "Open 24 hours",
-      "thursday": "Open 24 hours",
-      "friday": "Open 24 hours",
-      "saturday": "Open 24 hours",
-      "sunday": "Open 24 hours"
+      "monday": "7:00 AM – 1:00 AM",
+      "tuesday": "7:00 AM – 1:00 AM",
+      "wednesday": "7:00 AM – 1:00 AM",
+      "thursday": "7:00 AM – 1:00 AM",
+      "friday": "7:00 AM – 1:00 AM",
+      "saturday": "7:00 AM – 1:00 AM",
+      "sunday": "7:00 AM – 1:00 AM"
     },
     "rating": 4.4,
     "reviewCount": 551,
@@ -1719,68 +1716,9 @@
     "googlePlaceId": null,
     "latitude": 29.4241,
     "longitude": -98.4936,
-    "is24Hours": true,
+    "is24Hours": false,
     "hasWiFi": false,
     "hasParking": false,
-    "acceptsCards": false,
-    "hasMobilePay": false,
-    "hasVendingMachines": false,
-    "hasAttendant": false,
-    "hasRestroom": false,
-    "isVerified": false,
-    "verifiedAt": null,
-    "claimedBy": null,
-    "verificationBadge": "none"
-  },
-  {
-    "id": "d36831a1-15ea-4886-8eaf-6b4aefac1e02",
-    "slug": "laundrolab-san-antonio-mccreless-san-antonio-tx",
-    "name": "LaundroLab San Antonio - McCreless",
-    "address": "2368 E Southcross Blvd",
-    "city": "San Antonio",
-    "state": "TX",
-    "zipCode": "78223",
-    "phone": "(210) 233-6165",
-    "website": "https://www.laundrolabusa.com",
-    "hours": {
-      "monday": "7:00 AM - 11:00 PM",
-      "tuesday": "7:00 AM - 11:00 PM",
-      "wednesday": "7:00 AM - 11:00 PM",
-      "thursday": "7:00 AM - 11:00 PM",
-      "friday": "7:00 AM - 11:00 PM",
-      "saturday": "7:00 AM - 11:00 PM",
-      "sunday": "7:00 AM - 11:00 PM"
-    },
-    "rating": 4.4,
-    "reviewCount": 105,
-    "services": [
-      "Self-Service",
-      "Wash & Fold"
-    ],
-    "paymentMethods": [
-      "Cash",
-      "Credit Card",
-      "Mobile App"
-    ],
-    "amenities": [
-      "McCreless Location",
-      "Extended Hours",
-      "Modern Equipment"
-    ],
-    "pricing": {
-      "washPrice": "$4.00",
-      "dryPrice": "$2.75",
-      "washFoldPrice": "$1.35/lb"
-    },
-    "description": "LaundroLab's McCreless location in San Antonio offering extended hours and modern laundry facilities.",
-    "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=300&fit=crop&auto=format&q=80",
-    "customImageUrl": null,
-    "googlePlaceId": null,
-    "latitude": 29.4241,
-    "longitude": -98.4936,
-    "is24Hours": false,
-    "hasWiFi": true,
-    "hasParking": true,
     "acceptsCards": false,
     "hasMobilePay": false,
     "hasVendingMachines": false,
@@ -1906,21 +1844,21 @@
   {
     "id": "16418569-1019-4387-835a-b4c238af92ae",
     "slug": "laundrolab-laundromat-san-antonio-tx",
-    "name": "LaundroLab Laundromat",
-    "address": "2368 E Southcross",
+    "name": "LaundroLab San Antonio - McCreless",
+    "address": "2368 E Southcross Blvd",
     "city": "San Antonio",
     "state": "TX",
     "zipCode": "78223",
     "phone": "(210) 233-6165",
     "website": "https://www.laundrolabusa.com/tx/san-antonio/mccreless/home",
     "hours": {
-      "monday": "7:00 AM – 11:00 PM",
-      "tuesday": "7:00 AM – 11:00 PM",
-      "wednesday": "7:00 AM – 11:00 PM",
-      "thursday": "7:00 AM – 11:00 PM",
-      "friday": "7:00 AM – 11:00 PM",
-      "saturday": "7:00 AM – 11:00 PM",
-      "sunday": "7:00 AM – 11:00 PM"
+      "monday": "7:00 AM – 11:00 PM",
+      "tuesday": "7:00 AM – 11:00 PM",
+      "wednesday": "7:00 AM – 11:00 PM",
+      "thursday": "7:00 AM – 11:00 PM",
+      "friday": "7:00 AM – 11:00 PM",
+      "saturday": "7:00 AM – 11:00 PM",
+      "sunday": "7:00 AM – 11:00 PM"
     },
     "rating": 4.8,
     "reviewCount": 198,

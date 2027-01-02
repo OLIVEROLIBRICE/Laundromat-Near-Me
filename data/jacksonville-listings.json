@@ -13,30 +13,31 @@
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Apple Pay",
+      "Google Pay"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Community laundromat providing comprehensive washing and drying solutions in serving Jacksonville residents. Well-equipped with modern laundry machines."
+    "description": "Self-serve coin laundry and wash and fold drop-off with free Wi-Fi and a laundry card system taking cash, credit, debit, Apple Pay, and Google Pay. Open daily 7 AM to 8:30 PM, last wash 8 PM. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 2,
     "name": "LaundroLab Jacksonville",
     "address": "5243 Normandy Blvd, Jacksonville, FL 32205",
-    "phone": "(904) 555-0123",
+    "phone": null,
     "website": "https://www.laundrolabusa.com",
     "rating": 4.1,
     "reviewCount": 72,
     "services": [
       "Self-Service",
-      "Florida Location",
-      "Modern Equipment"
+      "Wash & Fold"
     ],
     "paymentMethods": [
       "Cash",
@@ -51,7 +52,7 @@
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "LaundroLab's Jacksonville location bringing modern laundry services to Florida residents."
+    "description": "The chain website describes self-service with mobile app payment and drop-off wash and fold, but did not confirm this Jacksonville address or its hours on the page checked Jan 1, 2027. Confirm the location is open before you go."
   },
   {
     "id": 3,
@@ -66,18 +67,17 @@
       "Wash & Fold"
     ],
     "paymentMethods": [
-      "Cash",
       "Credit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Neighborhood laundromat serving serving Jacksonville residents with convenient washing and drying facilities. Known for modern equipment and clean environment."
+    "description": "Self-service with touchless card payment and wash-dry-fold drop-off from $1.35 per pound, 15 lb minimum, ready within 24 hours. Open daily 7 AM to 10 PM with free Wi-Fi. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 4,
@@ -115,27 +115,29 @@
     "reviewCount": 320,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "EBT"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
-    "hasParking": false,
-    "acceptsCards": false,
+    "hasWifi": true,
+    "hasParking": true,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Established laundry facility providing comprehensive washing and drying services in serving Jacksonville residents. Well-equipped with commercial-grade machines."
+    "description": "Self-service, wash and fold, and pickup and delivery with free Wi-Fi and parking. Monday to Saturday 7 AM to 11 PM, Sunday 6 AM to 10 PM. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 6,
     "name": "Flo Laundry",
     "address": "3520 Blanding Blvd Suite 2, Jacksonville, FL 32210",
-    "phone": "(904) 650-7957",
+    "phone": "(904) 738-7966",
     "website": "https://www.flolaundry.com/",
     "rating": 5,
     "reviewCount": 478,
@@ -145,17 +147,20 @@
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Apple Pay",
+      "Google Pay",
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Local laundry facility offering comprehensive washing and drying services to serving Jacksonville residents residents. Features well-maintained equipment and convenient location."
+    "description": "Self-service daily 7 AM to 11 PM, last wash 10 PM, with wash, dry and fold at this Blanding Blvd location for $1.95 per pound next-day or $2.25 per pound same-day. Pay by app or coinless laundry card. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 7,
@@ -171,17 +176,19 @@
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Apple Pay",
+      "Google Pay"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Professional laundromat serving the serving Jacksonville residents area with modern washing and drying equipment. Known for efficient service and clean facilities."
+    "description": "Self-serve laundry and wash and fold drop-off with free Wi-Fi and a laundry card system taking cash, credit, debit, Apple Pay, and Google Pay. Opens daily at 7 AM, last wash 8 PM. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 8,
@@ -193,21 +200,22 @@
     "reviewCount": 59,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
     "hasWifi": false,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Neighborhood laundromat featuring hub for laundry services serving serving Jacksonville residents with convenient washing and drying facilities. Known for modern equipment and clean environment."
+    "description": "Self-service daily 6 AM to midnight at this Monument Rd store, with cards, coins, and mobile pay. Wash, dry and fold drop-off is at the chain College St, San Jose, and Park Ave stores, and pickup and delivery runs across Jacksonville. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 9,
@@ -296,21 +304,22 @@
     "reviewCount": 132,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
       "Credit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
-    "is24Hours": true,
+    "is24Hours": false,
     "hasWifi": false,
     "hasParking": false,
     "acceptsCards": false,
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Full-service laundromat offering convenient washing and drying facilities in serving Jacksonville residents. Features modern equipment and a clean environment for all your laundry needs."
+    "description": "Self-service, drop-off wash and fold, and pickup and delivery. The business website lists this University Blvd address and phone but did not state this location hours when checked Jan 1, 2027, so confirm before you go."
   },
   {
     "id": 13,
@@ -322,7 +331,8 @@
     "reviewCount": 296,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -336,7 +346,7 @@
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Established washing facility offering reliable laundry services in serving Jacksonville residents. Features spacious layout and dependable equipment."
+    "description": "Self-serve machines open 24 hours, staffed Monday to Saturday 9 AM to 5 PM, plus wash and fold pickup and delivery at $2.00 per pound standard rate with a $30 minimum. Checked on the business website Jan 1, 2027."
   },
   {
     "id": 14,
@@ -374,7 +384,8 @@
     "reviewCount": 191,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -388,6 +399,6 @@
     "lat": 30.3322,
     "lng": -81.6557,
     "verified": false,
-    "description": "Community laundromat featuring large-capacity facility providing comprehensive washing and drying solutions in serving Jacksonville residents. Well-equipped with modern laundry machines."
+    "description": "Self-service coin laundry daily 7 AM to 10 PM with wash dry fold at $1.30 per pound and dry cleaning drop-off. Checked on the business website Jan 1, 2027."
   }
 ]

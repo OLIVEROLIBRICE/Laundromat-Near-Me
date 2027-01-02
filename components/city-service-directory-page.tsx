@@ -5,6 +5,12 @@ import { LaundromatCard } from "@/components/laundromat-card";
 import { getRelatedCityServices, type EligibleCityService } from "@/lib/city-service-directories";
 import { absoluteUrl } from "@/lib/seo";
 
+const chicagoVerifiedNotes: Record<string, string> = {
+  "24-hour": "We checked 25 Chicago storefronts on their own websites from Dec 24 to 28, 2026. Four of the 25 state they are open 24 hours daily. The listings below come from supplied directory records, so confirm tonight's hours with the store before a late trip.",
+  "wash-and-fold": "We checked 25 Chicago storefronts on their own websites from Dec 24 to 28, 2026. Twenty-one of the 25 state drop-off wash and fold, and 17 state pickup and delivery. Five operators publish a drop-off price, from $1.25 to $1.90 per pound. That is a published range from those five, not a Chicago average.",
+  "card-payment": "We checked 25 Chicago storefronts on their own websites from Dec 24 to 28, 2026. Most do not state payment options on the pages we checked. One does: Busy B Laundromat at 53rd and Ashland states it is card operated, checked Dec 25, 2026. Confirm card acceptance with the store before you go.",
+};
+
 export function CityServiceDirectoryPage({ entry }: { entry: EligibleCityService }) {
   const { city, service, listings, path, localPhrase } = entry;
   const relatedServices = getRelatedCityServices(entry);
@@ -53,6 +59,7 @@ export function CityServiceDirectoryPage({ entry }: { entry: EligibleCityService
           <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">{localPhrase}</h1>
           <p className="mt-6 text-lg leading-8 text-slate-700"><strong>{localPhrase}</strong> includes {listings.length} {service.listingLabel} {service.structuredBasis}.</p>
           <p className="mt-4 max-w-3xl leading-7 text-slate-600">The records below use supplied structured data. Confirm current hours, services, payment options, pricing, and availability directly with the business before visiting.</p>
+          {city.slug === "chicago" && chicagoVerifiedNotes[service.key] ? <p className="mt-4 max-w-3xl leading-7 text-slate-600">{chicagoVerifiedNotes[service.key]} See the <Link href="/chicago-laundromat-index" className="font-bold text-brand-700 underline decoration-brand-200 underline-offset-4">Chicago laundromat hours and services index</Link> for the checked stores, stated hours, and check dates.</p> : null}
           <div className="mt-7 flex flex-wrap gap-3">
             <Link href={service.nationalPath} className="focus-ring inline-flex items-center gap-2 rounded-xl bg-brand-600 px-5 py-3 font-extrabold text-white">Browse the national service directory <ArrowRight size={18}/></Link>
             <Link href={city.canonicalPath} className="focus-ring inline-flex items-center gap-2 rounded-xl border border-brand-200 bg-white px-5 py-3 font-extrabold text-brand-700">View all laundromats in {city.name}</Link>

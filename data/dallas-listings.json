@@ -965,8 +965,8 @@
     "rating": 4.8,
     "reviewCount": 126,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -980,7 +980,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Full-service washing facility offering quality laundry solutions in in the dynamic Dallas area. Features comfortable environment and well-maintained machines.",
+    "description": "Drop-off wash and fold with free pickup and delivery on orders of $30 or more. Self-service machines are not listed on the business website, checked Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1113,8 +1113,8 @@
   {
     "id": "3c3fcde4-431f-4420-9ea2-69614edcbcaa",
     "slug": "speed-washfolddry-cleaner-drop-off-125lb-pickupdelivery-155lb-same-day-washfold-dallas-tx",
-    "name": "Speed Wash&Fold/Dry Cleaner, Drop Off 1.25/lb, Pickup/Delivery 1.55/lb, Same Day Wash&Fold",
-    "address": "4828 Columbia Ave #400",
+    "name": "Speed Wash & Dry",
+    "address": "4828 Columbia Ave Suite 400",
     "city": "Dallas",
     "state": "TX",
     "zipCode": "75226",
@@ -1133,7 +1133,8 @@
     "reviewCount": 245,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -1147,7 +1148,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Established laundromat featuring hygiene-focused facility serving the in the dynamic Dallas area area with efficient washing and drying solutions. Popular choice for both self-service and drop-off laundry.",
+    "description": "Self-service laundry open 24 hours every day. Walk-in drop-off wash and fold is $1.45 per pound with a $10 minimum, 7 AM to 10 PM daily. Pickup and delivery is $1.85 per pound with a 20 pound minimum. Checked on the business website Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1177,23 +1178,25 @@
     "phone": "(214) 758-0519",
     "website": "http://www.scrubaduds.com/",
     "hours": {
-      "monday": "6:00 AM – 10:00 PM",
-      "tuesday": "6:00 AM – 10:00 PM",
-      "wednesday": "7:00 AM – 10:00 PM",
-      "thursday": "6:00 AM – 10:00 PM",
-      "friday": "6:00 AM – 10:00 PM",
-      "saturday": "6:00 AM – 10:00 PM",
-      "sunday": "6:00 AM – 10:00 PM"
+      "monday": "6:00 AM – 12:00 AM",
+      "tuesday": "6:00 AM – 12:00 AM",
+      "wednesday": "6:00 AM – 12:00 AM",
+      "thursday": "6:00 AM – 12:00 AM",
+      "friday": "6:00 AM – 12:00 AM",
+      "saturday": "6:00 AM – 12:00 AM",
+      "sunday": "6:00 AM – 12:00 AM"
     },
     "rating": 4.7,
     "reviewCount": 49,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Mobile App"
     ],
     "amenities": [
       "Standard Amenities"
@@ -1203,7 +1206,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Local washing facility providing reliable laundry services in in the dynamic Dallas area. Popular choice for both quick wash and full-service laundry needs. This 4.70-star rated facility provides dependable service.",
+    "description": "Self-service laundry open 6 AM to midnight daily, plus wash and fold and pickup and drop-off within 5 miles. Quarters, PayRange, cards, and cash accepted as stated on the business website, checked Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1213,7 +1216,7 @@
     "hasWiFi": false,
     "hasParking": false,
     "acceptsCards": false,
-    "hasMobilePay": false,
+    "hasMobilePay": true,
     "hasVendingMachines": false,
     "hasAttendant": false,
     "hasRestroom": false,
@@ -1279,65 +1282,6 @@
     "verificationBadge": "none"
   },
   {
-    "id": "4d1f7e4e-f62a-4fda-a146-8127c621eb56",
-    "slug": "wavemax-laundry-dallas-dallas-tx-2",
-    "name": "WaveMAX Laundry Dallas",
-    "address": "3220 West Davis St",
-    "city": "Dallas",
-    "state": "TX",
-    "zipCode": "75211",
-    "phone": "(214) 941-4555",
-    "website": "https://www.wavemaxlaundry.com",
-    "hours": {
-      "monday": "7:00 AM - 10:00 PM",
-      "tuesday": "7:00 AM - 10:00 PM",
-      "wednesday": "7:00 AM - 10:00 PM",
-      "thursday": "7:00 AM - 10:00 PM",
-      "friday": "7:00 AM - 10:00 PM",
-      "saturday": "7:00 AM - 10:00 PM",
-      "sunday": "7:00 AM - 10:00 PM"
-    },
-    "rating": 4.7,
-    "reviewCount": 178,
-    "services": [
-      "Self-Service",
-      "Wash & Fold"
-    ],
-    "paymentMethods": [
-      "Cash",
-      "Credit Card",
-      "Mobile Payment"
-    ],
-    "amenities": [
-      "High-Speed Machines",
-      "Well-Lit",
-      "Drop-off Service"
-    ],
-    "pricing": {
-      "washPrice": "$3.25",
-      "dryPrice": "$2.50",
-      "washFoldPrice": "$1.15/lb"
-    },
-    "description": "Cleanest, fastest, and safest laundromat in Dallas with 26 Electrolux washers (18-80 lbs) and 28 Electrolux dryers.",
-    "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=300&fit=crop&auto=format&q=80",
-    "customImageUrl": null,
-    "googlePlaceId": null,
-    "latitude": 32.7767,
-    "longitude": -96.797,
-    "is24Hours": false,
-    "hasWiFi": true,
-    "hasParking": true,
-    "acceptsCards": false,
-    "hasMobilePay": false,
-    "hasVendingMachines": false,
-    "hasAttendant": false,
-    "hasRestroom": false,
-    "isVerified": false,
-    "verifiedAt": null,
-    "claimedBy": null,
-    "verificationBadge": "none"
-  },
-  {
     "id": "14a9a7ab-29c1-46ff-8c43-53df8baaae18",
     "slug": "speed-queen-laundry-dallas-tx",
     "name": "Speed Queen Laundry",
@@ -1353,8 +1297,8 @@
       "wednesday": "7:00 AM – 11:00 PM",
       "thursday": "7:00 AM – 11:00 PM",
       "friday": "7:00 AM – 11:00 PM",
-      "saturday": "6:00 AM – 11:00 PM",
-      "sunday": "6:00 AM – 11:00 PM"
+      "saturday": "7:00 AM – 11:00 PM",
+      "sunday": "7:00 AM – 11:00 PM"
     },
     "rating": 4.7,
     "reviewCount": 412,
@@ -1598,7 +1542,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Established washing facility offering comprehensive laundry services in in the dynamic Dallas area. Features modern equipment and convenient location for easy access.",
+    "description": "Self-service laundry open daily 8 AM to 10 PM, last wash 9 PM. Drop-off wash, dry, and fold is $1.00 per pound with same-day service available. Checked on the business website Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1620,7 +1564,7 @@
   {
     "id": "bd56c5b9-8290-4fc9-beea-fa77a0a1bb65",
     "slug": "sunshine-laundry-dry-cleaner-dallas-tx",
-    "name": "Sunshine Laundry & Dry Cleaner",
+    "name": "Sunshine Laundry & Dry Cleaners",
     "address": "4114 Maple Ave",
     "city": "Dallas",
     "state": "TX",
@@ -1639,8 +1583,9 @@
     "rating": 4.7,
     "reviewCount": 637,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Dry Cleaning",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -1654,7 +1599,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Local laundry facility offering comprehensive washing and drying services to in the dynamic Dallas area residents. Features well-maintained equipment and convenient location.",
+    "description": "Wash and fold drop-off, dry cleaning, and pickup and delivery. Closed Sundays. Self-service machines are not listed on the business website, checked Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -2010,7 +1955,7 @@
   {
     "id": "09f14715-fba2-46f2-8cbd-b9d1b47375a2",
     "slug": "wavemax-laundry-dallas-dallas-tx",
-    "name": "WaveMax Laundry Dallas",
+    "name": "WaveMAX Laundry Dallas",
     "address": "3220 W Davis St",
     "city": "Dallas",
     "state": "TX",
@@ -2030,10 +1975,10 @@
     "reviewCount": 387,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
-      "Cash",
       "Credit Card"
     ],
     "amenities": [
@@ -2145,8 +2090,7 @@
       "Wash & Fold"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "amenities": [
       "Standard Amenities"
@@ -2156,7 +2100,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Neighborhood coin laundry offering convenient washing and drying solutions in in the dynamic Dallas area. Features spacious facility and reliable equipment.",
+    "description": "Self-service and drop-off laundry open 7 AM to 11 PM, last wash 9:30 PM, with cashless app payment. Checked on the business website Dec 30, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -2166,7 +2110,7 @@
     "hasWiFi": false,
     "hasParking": false,
     "acceptsCards": false,
-    "hasMobilePay": false,
+    "hasMobilePay": true,
     "hasVendingMachines": false,
     "hasAttendant": false,
     "hasRestroom": false,

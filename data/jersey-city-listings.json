@@ -8,8 +8,9 @@
     "rating": 4.8,
     "reviewCount": 56,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -23,7 +24,7 @@
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Established washing facility offering reliable laundry services in Jersey City, NJ. Features spacious layout and dependable equipment."
+    "description": "Wash and fold with pickup and delivery, dry cleaning, and commercial laundry. Weekdays 8 AM to 9:30 PM, weekends 7 AM to 9:30 PM. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 2,
@@ -34,7 +35,9 @@
     "rating": 4.1,
     "reviewCount": 229,
     "services": [
-      "Self-Service"
+      "Self-Service",
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -48,7 +51,7 @@
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Community laundromat providing comprehensive washing and drying solutions in Jersey City, NJ. Well-equipped with modern laundry machines."
+    "description": "Self-service and wash and fold daily 6 AM to 8 PM, last wash at 8 PM, with pickup and delivery available. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 3,
@@ -162,21 +165,21 @@
     "reviewCount": 446,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
     "acceptsCards": false,
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Local laundry facility offering comprehensive washing and drying services to Jersey City, NJ residents. Features well-maintained equipment and convenient location."
+    "description": "Self-service coin laundry and wash and fold drop-off, open 24 hours, with pickup and delivery and free Wi-Fi. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 8,
@@ -187,8 +190,8 @@
     "rating": 4.6,
     "reviewCount": 266,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -202,7 +205,7 @@
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Family-friendly laundromat serving Jersey City, NJ with convenient washing and drying services. Features comfortable seating and modern laundry equipment."
+    "description": "Eco-friendly dry cleaning and laundry with free regular pickup daily 2 to 7 PM. Open 7 days 7 AM to 9 PM, last wash 7 PM. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 9,
@@ -238,7 +241,9 @@
     "rating": 4,
     "reviewCount": 134,
     "services": [
-      "Self-Service"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -252,7 +257,7 @@
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Neighborhood laundromat serving Jersey City, NJ with convenient washing and drying facilities. Known for modern equipment and clean environment."
+    "description": "Door-to-door pickup and delivery laundry and dry cleaning with overnight turnaround. The business website did not state a storefront address or hours when checked Dec 31, 2026, so confirm details and current per-pound price before ordering."
   },
   {
     "id": 11,
@@ -264,47 +269,47 @@
     "reviewCount": 125,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
     "acceptsCards": false,
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Full-service washing facility offering quality laundry solutions in Jersey City, NJ. Features comfortable environment and well-maintained machines."
+    "description": "Self-service coin laundry and wash and fold drop-off, Monday to Friday 6:30 AM to midnight, Saturday and Sunday 5 AM to midnight, with pickup and delivery and free Wi-Fi. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 12,
     "name": "American Laundromat of Jersey City",
     "address": "389 Central Ave, Jersey City, NJ 07307",
-    "phone": "(973) 833-4225",
+    "phone": "(201) 386-9274",
     "website": "https://www.theamericanlaundromat.com/near-me/jersey-city.shtml",
     "rating": 4.5,
     "reviewCount": 196,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
-    "is24Hours": true,
-    "hasWifi": false,
+    "is24Hours": false,
+    "hasWifi": true,
     "hasParking": false,
     "acceptsCards": false,
     "lat": 40.7178,
     "lng": -74.0431,
     "verified": false,
-    "description": "Neighborhood laundromat providing quality washing and drying services to the Jersey City, NJ community. Well-equipped with commercial-grade machines."
+    "description": "Self-service coin laundry and wash and fold drop-off, Monday to Friday 6 AM to 10 PM, Saturday and Sunday 5 AM to midnight, with pickup and delivery and free Wi-Fi. Checked on the business website Dec 31, 2026."
   },
   {
     "id": 13,

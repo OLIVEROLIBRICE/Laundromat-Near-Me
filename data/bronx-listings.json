@@ -84,21 +84,21 @@
     "reviewCount": 527,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Spotless environment laundromat offering convenient washing and drying facilities in Bronx, NY. Features modern equipment and a clean environment for all your laundry needs."
+    "description": "Self-service and wash and fold, open 24 hours every day. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 5,
@@ -315,7 +315,8 @@
     "rating": 4.2,
     "reviewCount": 138,
     "services": [
-      "Self-Service"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -329,7 +330,7 @@
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Convenient laundromat providing efficient washing and drying services in Bronx, NY. Popular with local residents for its reliable machines and clean environment. This 4.20-star rated facility provides dependable service."
+    "description": "Pickup and delivery laundry. Hours: Monday to Thursday 6 AM to 10:30 PM, Friday to Sunday 5 AM to 10:30 PM. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 14,
@@ -492,21 +493,23 @@
     "reviewCount": 190,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Debit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
+    "hasWifi": true,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Community-focused laundromat providing reliable washing and drying services to residents of Bronx, NY. Known for well-maintained machines and friendly service."
+    "description": "Fully attended self-service, wash and fold, and pickup and delivery, open daily 7 AM to 9 PM. Credit, debit, EBT, and cash accepted. Dry cleaning is not offered at the Bronx location. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 21,
@@ -673,21 +676,21 @@
     "reviewCount": 484,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
-    "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "is24Hours": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Spotless environment washing facility offering quality laundry solutions in Bronx, NY. Features comfortable environment and well-maintained machines."
+    "description": "Self-service and wash and fold. Hours: Monday to Thursday 6 AM to 12:30 AM, Friday 6 AM to midnight, Saturday and Sunday open 24 hours. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 28,
@@ -703,17 +706,18 @@
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Debit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
     "hasWifi": false,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Professional coin laundry providing efficient washing and drying solutions in Bronx, NY. Popular choice for reliable laundry services."
+    "description": "Self-service and wash dry fold, open 24 hours, 7 days a week. Wash and fold special listed at $1.19 per pound. Smart card system, no coins. Cash, credit, debit, and EBT accepted. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 29,
@@ -725,21 +729,21 @@
     "reviewCount": 529,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Community laundromat featuring hygiene-focused facility providing comprehensive washing and drying solutions in Bronx, NY. Well-equipped with modern laundry machines."
+    "description": "Self-service and same-day wash and fold, open 24 hours every day, fully attended. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 30,
@@ -751,21 +755,21 @@
     "reviewCount": 326,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Established laundromat featuring emphasis on cleanliness serving the Bronx, NY area with efficient washing and drying solutions. Popular choice for both self-service and drop-off laundry."
+    "description": "Self-service and wash and fold, open daily 5 AM to midnight. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 31,
@@ -985,7 +989,8 @@
     "reviewCount": 21,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -999,7 +1004,7 @@
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Established washing facility offering reliable laundry services in Bronx, NY. Features spacious layout and dependable equipment."
+    "description": "Self-service, wash and fold, and pickup and delivery, open 6 AM to 11 PM. Next-day wash and fold listed at $1.39 per pound, 10 pound minimum. Pickup and delivery from $1.99 per pound, 30 pound minimum. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 40,
@@ -1062,21 +1067,21 @@
     "reviewCount": 641,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Convenient laundromat featuring hygiene-focused facility serving the Bronx, NY area with efficient washing and drying services. Popular with residents for reliable equipment."
+    "description": "Self-service and wash and fold, open 24 hours every day. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 43,
@@ -1088,21 +1093,21 @@
     "reviewCount": 283,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Hygiene-focused facility laundromat offering convenient washing and drying facilities in Bronx, NY. Features modern equipment and a clean environment for all your laundry needs."
+    "description": "Self-service and wash and fold, open 24 hours every day. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 44,
@@ -1165,21 +1170,22 @@
     "reviewCount": 510,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Large Capacity",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Mobile App"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": true,
-    "hasWifi": false,
-    "hasParking": false,
+    "hasWifi": true,
+    "hasParking": true,
     "acceptsCards": false,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Family-friendly laundromat featuring spotless environment serving Bronx, NY with convenient washing and drying services. Features comfortable seating and modern laundry equipment."
+    "description": "Self-service, wash and fold, and pickup and delivery, open 24 hours every day. Coin-free card or app payment, free Wi-Fi, and on-site parking. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 47,
@@ -1731,21 +1737,22 @@
     "reviewCount": 60,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
-      "Cash",
       "Credit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
     "is24Hours": false,
     "hasWifi": false,
     "hasParking": false,
-    "acceptsCards": false,
+    "acceptsCards": true,
     "lat": 40.8448,
     "lng": -73.8648,
     "verified": false,
-    "description": "Neighborhood laundromat featuring emphasis on cleanliness providing quality washing and drying services to the Bronx, NY community. Well-equipped with commercial-grade machines."
+    "description": "Fully attended laundromat and dry cleaning, open daily 7 AM to 9:30 PM. Wash and fold pickup and delivery with a 20 pound minimum. Card payment. Checked on the business website Dec 30, 2026."
   },
   {
     "id": 69,

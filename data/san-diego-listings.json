@@ -76,11 +76,14 @@
     "rating": 4,
     "reviewCount": 164,
     "services": [
-      "Self-Service"
+      "Self-Service",
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Mobile App"
     ],
     "amenities": [
       "Standard Amenities"
@@ -90,7 +93,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Family-friendly laundromat featuring neighborhood corner spot serving in beautiful San Diego with convenient washing and drying services. Features comfortable seating and modern laundry equipment.",
+    "description": "Self-service daily 7 AM to 9 PM, pay by app, card, or quarters. Walk-in wash and fold $1.95 per pound, 10 lb minimum, same-day $2.25 per pound, plus pickup and delivery. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -117,7 +120,7 @@
     "city": "San Diego",
     "state": "CA",
     "zipCode": "92110",
-    "phone": "(619) 549-3296",
+    "phone": "(619) 222-1412",
     "website": "https://pointlomacoinlaundry.com/",
     "hours": {
       "monday": "6:00 AM – 11:00 PM",
@@ -132,11 +135,11 @@
     "reviewCount": 163,
     "services": [
       "Self-Service",
-      "Coin-Operated"
+      "Coin-Operated",
+      "Wash & Fold"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Cash"
     ],
     "amenities": [
       "Standard Amenities"
@@ -146,7 +149,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Established washing facility offering reliable laundry services in in beautiful San Diego. Features spacious layout and dependable equipment.",
+    "description": "Self-service coin laundry and fluff and fold drop-off, open daily 6 AM to 11 PM with last wash at 9:30 PM. Cash only. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -511,19 +514,21 @@
     "phone": "(619) 487-9766",
     "website": "http://www.4thavecleaners.com/",
     "hours": {
-      "monday": "8:00 AM – 2:00 AM",
-      "tuesday": "8:00 AM – 2:00 AM",
-      "wednesday": "8:00 AM – 2:00 AM",
-      "thursday": "8:00 AM – 2:00 AM",
-      "friday": "8:00 AM – 2:00 AM",
-      "saturday": "8:00 AM – 2:00 AM",
-      "sunday": "8:00 AM – 2:00 AM"
+      "monday": "9:00 AM – 5:00 PM",
+      "tuesday": "9:00 AM – 5:00 PM",
+      "wednesday": "9:00 AM – 5:00 PM",
+      "thursday": "9:00 AM – 5:00 PM",
+      "friday": "9:00 AM – 5:00 PM",
+      "saturday": "9:00 AM – 5:00 PM",
+      "sunday": "9:00 AM – 5:00 PM"
     },
     "rating": 3.9,
     "reviewCount": 231,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -537,7 +542,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Local laundry facility offering comprehensive washing and drying services to in beautiful San Diego residents. Features well-maintained equipment and convenient location.",
+    "description": "Self-serve washers, wash and fold $2.00 per pound, 15 lb minimum, plus pickup and delivery and dry cleaning. Hours on the business website read daily 9 AM to 5 PM when checked Dec 31, 2026, so confirm before you go.",
     "imageUrl": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -857,7 +862,8 @@
     "reviewCount": 177,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -871,7 +877,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Professional laundromat offering reliable washing and drying solutions in in beautiful San Diego. Known for clean facilities and well-maintained equipment.",
+    "description": "Self-service daily 7 AM to 10 PM, last wash 8:30 PM, free dry with wash. Wash and fold $1.89 per pound next day, $45 minimum, plus pickup and delivery. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -901,19 +907,21 @@
     "phone": "(619) 269-3973",
     "website": "https://www.getitcleanlaundry.com/",
     "hours": {
-      "monday": "7:00 AM – 10:00 PM",
-      "tuesday": "7:00 AM – 10:00 PM",
-      "wednesday": "7:00 AM – 10:00 PM",
-      "thursday": "7:00 AM – 10:00 PM",
-      "friday": "7:00 AM – 10:00 PM",
-      "saturday": "7:00 AM – 10:00 PM",
-      "sunday": "7:00 AM – 10:00 PM"
+      "monday": "6:00 AM – 10:00 PM",
+      "tuesday": "6:00 AM – 10:00 PM",
+      "wednesday": "6:00 AM – 10:00 PM",
+      "thursday": "6:00 AM – 10:00 PM",
+      "friday": "6:00 AM – 10:00 PM",
+      "saturday": "6:00 AM – 10:00 PM",
+      "sunday": "6:00 AM – 10:00 PM"
     },
     "rating": 4.3,
     "reviewCount": 99,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -927,7 +935,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Established laundromat featuring emphasis on cleanliness serving the in beautiful San Diego area with efficient washing and drying solutions. Popular choice for both self-service and drop-off laundry.",
+    "description": "Self-service open 6 AM to 10 PM, 365 days, plus wash and fold, pickup and delivery, dry cleaning, and commercial laundry. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1025,7 +1033,8 @@
     "reviewCount": 104,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -1039,7 +1048,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Community laundromat providing comprehensive washing and drying solutions in in beautiful San Diego. Well-equipped with modern laundry machines.",
+    "description": "Self-serve 5 AM to 10 PM, open to midnight Thursday and Sunday, with wash and fold drop-off and pickup and delivery. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1095,7 +1104,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Full-service laundromat offering reliable washing and drying solutions in in beautiful San Diego. Features modern equipment and convenient operating hours.",
+    "description": "This address was not on the business website location list when checked Dec 31, 2026. The record is supplied and not independently verified, so confirm the store is open before you go.",
     "imageUrl": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1123,7 +1132,7 @@
     "state": "CA",
     "zipCode": "92104",
     "phone": "(619) 795-9588",
-    "website": "http://www.sdlaundryroom.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+    "website": null,
     "hours": {
       "monday": "6:30 AM – 11:00 PM",
       "tuesday": "6:30 AM – 11:00 PM",
@@ -1181,19 +1190,20 @@
     "phone": "(619) 546-9274",
     "website": "https://www.freshcleanlaundromat.com/",
     "hours": {
-      "monday": "6:00 AM – 11:00 PM",
-      "tuesday": "6:00 AM – 11:00 PM",
-      "wednesday": "6:00 AM – 11:00 PM",
-      "thursday": "6:00 AM – 11:00 PM",
-      "friday": "6:00 AM – 11:00 PM",
-      "saturday": "6:00 AM – 11:00 PM",
-      "sunday": "6:00 AM – 11:00 PM"
+      "monday": "6:00 AM – 11:30 PM",
+      "tuesday": "6:00 AM – 11:30 PM",
+      "wednesday": "6:00 AM – 11:30 PM",
+      "thursday": "6:00 AM – 11:30 PM",
+      "friday": "6:00 AM – 11:30 PM",
+      "saturday": "6:00 AM – 11:30 PM",
+      "sunday": "6:00 AM – 11:30 PM"
     },
     "rating": 4.6,
     "reviewCount": 505,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -1207,7 +1217,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Emphasis on cleanliness coin laundry providing washing and drying solutions in in beautiful San Diego. Known for clean facilities and dependable laundry equipment.",
+    "description": "Self-service and wash and fold daily 6 AM to 11:30 PM, last wash 10 PM, with free pickup and delivery. Checked on the business website Dec 31, 2026.",
     "imageUrl": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,

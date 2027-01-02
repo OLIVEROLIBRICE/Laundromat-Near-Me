@@ -108,7 +108,7 @@
     "name": "Super Cycle Laundromat",
     "address": "1234 E 79th St, Chicago, IL 60619",
     "phone": "(312) 756-8773",
-    "website": "http://www.supercyclelaundromat.com/",
+    "website": null,
     "rating": 4.7,
     "reviewCount": 86,
     "services": [
@@ -444,7 +444,7 @@
   {
     "id": 18,
     "name": "Wash Smart Lavanderia",
-    "address": "2523 W Cermak Rd, Chicago, IL 60632",
+    "address": "2523 W Cermak Rd, Chicago, IL 60608",
     "phone": "(773) 884-2181",
     "website": "https://washsmartlaundry.com/location/2523-w-cermak-road/?utm_source=google&utm_medium=gmb&utm_campaign=2523WCermak",
     "rating": 4.6,
@@ -529,8 +529,7 @@
     "rating": 4.8,
     "reviewCount": 393,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Self-Service"
     ],
     "paymentMethods": [
       "Cash",
@@ -704,15 +703,16 @@
   },
   {
     "id": 28,
-    "name": "Spincycle Laundromat",
+    "name": "BrightSpin Laundry",
     "address": "6200 N Western Ave, Chicago, IL 60659",
     "phone": "(773) 961-7354",
-    "website": "http://www.spincyclelaundrychicago.com/",
+    "website": "https://mybrightspin.com/",
     "rating": 4.4,
     "reviewCount": 451,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -745,7 +745,7 @@
       "Credit Card"
     ],
     "pricing": "Wash $3.50; dry $2.50; wash-and-fold $1.25/lb",
-    "is24Hours": true,
+    "is24Hours": false,
     "hasWifi": false,
     "hasParking": false,
     "acceptsCards": false,

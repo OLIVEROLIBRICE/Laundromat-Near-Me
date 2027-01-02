@@ -174,22 +174,20 @@
     "city": "Seattle",
     "state": "WA",
     "zipCode": "98105",
-    "phone": "(206) 548-1321",
+    "phone": "(206) 853-6522",
     "website": "http://www.seattlelaundryservice.com/",
     "hours": {
-      "monday": "9:00 AM – 4:45 PM",
-      "tuesday": "9:00 AM – 4:45 PM",
-      "wednesday": "9:00 AM – 4:45 PM",
-      "thursday": "9:00 AM – 4:45 PM",
-      "friday": "9:00 AM – 4:45 PM",
-      "saturday": "9:00 AM – 4:45 PM",
-      "sunday": "9:00 AM – 4:45 PM"
+      "monday": "9:00 AM – 8:00 PM",
+      "tuesday": "9:00 AM – 8:00 PM",
+      "wednesday": "9:00 AM – 8:00 PM",
+      "thursday": "9:00 AM – 8:00 PM",
+      "friday": "9:00 AM – 8:00 PM",
+      "saturday": "9:00 AM – 7:00 PM",
+      "sunday": "9:00 AM – 7:00 PM"
     },
     "rating": 3.4,
     "reviewCount": 59,
-    "services": [
-      "Self-Service"
-    ],
+    "services": [],
     "paymentMethods": [
       "Cash",
       "Credit Card"
@@ -202,7 +200,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Community laundromat providing comprehensive washing and drying solutions in in the Pacific Northwest. Well-equipped with modern laundry machines.",
+    "description": "The business website names this location University Laundry Center and lists Monday to Friday 9 AM to 8 PM and Saturday and Sunday 9 AM to 7 PM. Services were not stated on the page checked Jan 1, 2027, so confirm before you go.",
     "imageUrl": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -232,19 +230,20 @@
     "phone": "(888) 850-2444",
     "website": "https://www.rinse.com/",
     "hours": {
-      "monday": "Open 24 hours",
-      "tuesday": "Open 24 hours",
-      "wednesday": "Open 24 hours",
-      "thursday": "Open 24 hours",
-      "friday": "Open 24 hours",
-      "saturday": "Open 24 hours",
-      "sunday": "Open 24 hours"
+      "monday": "Pickup and delivery only",
+      "tuesday": "Pickup and delivery only",
+      "wednesday": "Pickup and delivery only",
+      "thursday": "Pickup and delivery only",
+      "friday": "Pickup and delivery only",
+      "saturday": "Pickup and delivery only",
+      "sunday": "Pickup and delivery only"
     },
     "rating": 4.3,
     "reviewCount": 40,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
       "Cash",
@@ -258,13 +257,13 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Hygiene-focused facility laundromat offering convenient washing and drying facilities in in the Pacific Northwest. Features modern equipment and a clean environment for all your laundry needs.",
+    "description": "Pickup and delivery laundry and dry cleaning only, with no walk-in storefront hours stated on the business website when checked Jan 1, 2027. Confirm service area, turnaround, and current pricing before ordering.",
     "imageUrl": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
     "latitude": 47.6062,
     "longitude": -122.3321,
-    "is24Hours": true,
+    "is24Hours": false,
     "hasWiFi": false,
     "hasParking": false,
     "acceptsCards": false,
@@ -355,8 +354,8 @@
     "rating": 5,
     "reviewCount": 5,
     "services": [
-      "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -370,7 +369,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Full-service laundromat offering convenient washing and drying facilities in in the Pacific Northwest. Features modern equipment and a clean environment for all your laundry needs.",
+    "description": "Wash and fold with pickup and delivery. The business website did not state store hours or self-service when checked Jan 1, 2027, so confirm both before you go.",
     "imageUrl": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -394,25 +393,26 @@
     "slug": "lumin-laundry-seattle-wa",
     "name": "Lumin Laundry",
     "address": "20154 Ballinger Way NE",
-    "city": "Seattle",
+    "city": "Shoreline",
     "state": "WA",
     "zipCode": "98155",
     "phone": "(206) 913-2003",
     "website": "https://luminlaundry.com/",
     "hours": {
-      "monday": "9:00 AM – 9:00 PM",
-      "tuesday": "9:00 AM – 9:00 PM",
-      "wednesday": "9:00 AM – 9:00 PM",
-      "thursday": "9:00 AM – 9:00 PM",
-      "friday": "9:00 AM – 9:00 PM",
-      "saturday": "8:00 AM – 9:00 PM",
-      "sunday": "8:00 AM – 9:00 PM"
+      "monday": "8:00 AM – 9:00 PM",
+      "tuesday": "8:00 AM – 9:00 PM",
+      "wednesday": "8:00 AM – 9:00 PM",
+      "thursday": "8:00 AM – 9:00 PM",
+      "friday": "8:00 AM – 9:00 PM",
+      "saturday": "7:00 AM – 9:00 PM",
+      "sunday": "7:00 AM – 9:00 PM"
     },
     "rating": 4.9,
     "reviewCount": 244,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -426,7 +426,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Full-service washing facility offering quality laundry solutions in in the Pacific Northwest. Features comfortable environment and well-maintained machines.",
+    "description": "Self-service, wash and fold, and pickup and delivery in Shoreline. Monday to Friday 8 AM to 9 PM, Saturday and Sunday 7 AM to 9 PM, last wash 7:30 PM. Checked on the business website Jan 1, 2027.",
     "imageUrl": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -453,7 +453,7 @@
     "city": "Seattle",
     "state": "WA",
     "zipCode": "98144",
-    "phone": "(206) 914-2993",
+    "phone": "(206) 944-0301",
     "website": "https://laundryday.us/locations/seattle/",
     "hours": {
       "monday": "8:00 AM – 7:30 PM",
@@ -468,7 +468,8 @@
     "reviewCount": 372,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -482,7 +483,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Convenient laundromat serving the in the Pacific Northwest area with efficient washing and drying services. Popular with residents for reliable equipment.",
+    "description": "Self-serve, wash and fold, and pickup and delivery. The business website showed two different schedules for this location when checked Jan 1, 2027, so confirm current hours before you go.",
     "imageUrl": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -580,7 +581,8 @@
     "reviewCount": 67,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery"
     ],
     "paymentMethods": [
       "Cash",
@@ -594,7 +596,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Community-focused laundromat providing reliable washing and drying services to residents of in the Pacific Northwest. Known for well-maintained machines and friendly service.",
+    "description": "Self-service and wash-dry-fold daily 6 AM to 9 PM, including holidays, last wash 7:30 PM, with pickup and delivery available. Checked on the business website Jan 1, 2027.",
     "imageUrl": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -659,64 +661,6 @@
     "is24Hours": false,
     "hasWiFi": false,
     "hasParking": false,
-    "acceptsCards": false,
-    "hasMobilePay": false,
-    "hasVendingMachines": false,
-    "hasAttendant": false,
-    "hasRestroom": false,
-    "isVerified": false,
-    "verifiedAt": null,
-    "claimedBy": null,
-    "verificationBadge": "none"
-  },
-  {
-    "id": "4547acc0-1367-4b34-9aef-af18fe843f26",
-    "slug": "seatacs-best-laundromat-seattle-wa",
-    "name": "Seatac's Best Laundromat",
-    "address": "17730 Ambaum Blvd S",
-    "city": "Seattle",
-    "state": "WA",
-    "zipCode": "98148",
-    "phone": "(206) 243-4556",
-    "website": null,
-    "hours": {
-      "monday": "7:00 AM - 9:00 PM",
-      "tuesday": "7:00 AM - 9:00 PM",
-      "wednesday": "7:00 AM - 9:00 PM",
-      "thursday": "7:00 AM - 9:00 PM",
-      "friday": "7:00 AM - 9:00 PM",
-      "saturday": "7:00 AM - 9:00 PM",
-      "sunday": "7:00 AM - 9:00 PM"
-    },
-    "rating": 4.8,
-    "reviewCount": 126,
-    "services": [
-      "Self-Service",
-      "Wash & Fold"
-    ],
-    "paymentMethods": [
-      "Cash",
-      "Credit Card"
-    ],
-    "amenities": [
-      "All Machine Sizes",
-      "Large Dryers",
-      "Friendly Staff"
-    ],
-    "pricing": {
-      "washPrice": "$3.25",
-      "dryPrice": "$2.50",
-      "washFoldPrice": "$1.20/lb"
-    },
-    "description": "SO clean, so friendly. Not a single machine out of order. Credit card capabilities on a lot of the machines.",
-    "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=300&fit=crop&auto=format&q=80",
-    "customImageUrl": null,
-    "googlePlaceId": null,
-    "latitude": 47.6062,
-    "longitude": -122.3321,
-    "is24Hours": false,
-    "hasWiFi": false,
-    "hasParking": true,
     "acceptsCards": false,
     "hasMobilePay": false,
     "hasVendingMachines": false,
@@ -1098,7 +1042,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Full-service coin laundry providing washing and drying solutions in in the Pacific Northwest. Known for clean facilities and dependable laundry equipment.",
+    "description": "Self-service daily 6 AM to 10 PM and drop-off wash and fold daily 9 AM to 10 PM, last wash start 8:45 PM. Checked on the business website Jan 1, 2027.",
     "imageUrl": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1252,11 +1196,14 @@
     "reviewCount": 150,
     "services": [
       "Self-Service",
-      "Wash & Fold"
+      "Wash & Fold",
+      "Pickup & Delivery",
+      "Dry Cleaning"
     ],
     "paymentMethods": [
-      "Cash",
-      "Credit Card"
+      "Credit Card",
+      "Apple Pay",
+      "Google Pay"
     ],
     "amenities": [
       "Standard Amenities"
@@ -1266,7 +1213,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Convenient coin-operated laundromat serving in the Pacific Northwest with efficient washing and drying facilities. Popular with local community members.",
+    "description": "Coinless self-service with cards, Apple Pay, and Google Pay, plus Drop-N-Go wash and fold, pickup and delivery, and dry cleaning. Monday to Friday 7 AM to 10 PM, Saturday and Sunday 6 AM to 10 PM. Checked on the business website Jan 1, 2027.",
     "imageUrl": "https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
@@ -1275,8 +1222,8 @@
     "is24Hours": false,
     "hasWiFi": false,
     "hasParking": false,
-    "acceptsCards": false,
-    "hasMobilePay": false,
+    "acceptsCards": true,
+    "hasMobilePay": true,
     "hasVendingMachines": false,
     "hasAttendant": false,
     "hasRestroom": false,
@@ -1352,7 +1299,7 @@
     "phone": "(206) 789-5004",
     "website": "http://www.transformation-surprise.com/",
     "hours": {
-      "monday": "6:30 AM – 7:00 PM",
+      "monday": "7:00 AM – 7:00 PM",
       "tuesday": "7:00 AM – 7:00 PM",
       "wednesday": "7:00 AM – 6:00 PM",
       "thursday": "7:00 AM – 7:00 PM",
@@ -1378,7 +1325,7 @@
       "dryPrice": "$2.50",
       "washFoldPrice": "$1.25/lb"
     },
-    "description": "Professional coin laundry providing efficient washing and drying solutions in in the Pacific Northwest. Popular choice for reliable laundry services.",
+    "description": "Self-serve laundry and drop-off wash, dry, fluff, and fold, with cash plus debit and credit card payment for washers. Sunday and Wednesday 7 AM to 6 PM, other days 7 AM to 7 PM. Checked on the business website Jan 1, 2027.",
     "imageUrl": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=400&h=300&fit=crop&auto=format&q=80",
     "customImageUrl": null,
     "googlePlaceId": null,
